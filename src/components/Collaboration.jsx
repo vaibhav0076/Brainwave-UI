@@ -1,7 +1,7 @@
 import { brainwaveSymbol, check } from "../assets";
 import { collabApps, collabContent, collabText } from "../constants";
 import Buttons from "./Buttons";
-import Section from "./section";
+import Section from "./Section";
 import {LeftCurve,RightCurve} from "./design/Collaboration";
 
 const Collaboration = () => {
