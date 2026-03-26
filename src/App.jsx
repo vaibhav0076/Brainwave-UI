@@ -6,7 +6,7 @@ import Hero from "./components/Hero";
 import Benifits from "./components/Benifits";
 import Collaboration from "./components/Collaboration";
 import Services from "./components/Services";
-import Pricing from "./components/pricing";
+import Pricing from "./components/Pricing";
 import Roadmap from "./components/Roadmap";
 import Footer from "./components/Footer";
 
