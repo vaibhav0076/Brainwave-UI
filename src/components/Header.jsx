@@ -3,7 +3,7 @@ import { navigation } from "../constants";
 import { useLocation } from "react-router-dom";
 import Button from "./Buttons";
 import MenuSvg from "../assets/svg/MenuSvg";
-import {HamburgerMenu} from "./design/header";
+import {HamburgerMenu} from "./design/Header";
 import { use } from "react";
 import { useState } from "react";
 import {disablePageScroll, enablePageScroll} from 'scroll-lock';
