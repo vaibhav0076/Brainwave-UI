@@ -3,7 +3,7 @@ import Section from "./Section";
 import { service1, service2, service3, check } from "../assets";
 import { brainwaveServices, brainwaveServicesIcons } from "../constants";
 import Generating from "./Generating";
-import { Gradient, PhotoChatMessage, VideoBar, VideoChatMessage } from "./design/services";
+import { Gradient, PhotoChatMessage, VideoBar, VideoChatMessage } from "./design/Services";
 
 const Services = () => {
   return (
