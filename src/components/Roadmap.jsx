@@ -1,6 +1,6 @@
 import Buttons from "./Buttons";
 import Heading from "./Heading";
-import Section from "./section";
+import Section from "./Section";
 import Tagline from "./Tagline";
 import { roadmap } from "../constants";
 import { check2, grid, loading1 } from "../assets";

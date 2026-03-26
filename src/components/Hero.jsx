@@ -1,8 +1,8 @@
 import React, { useRef } from "react";
-import Section from "./section";
+import Section from "./Section";
 import { curve, heroBackground, robot } from "../assets";
 import Buttons from "./Buttons";
-import { BackgroundCircles,BottomLine,Gradient } from "./design/Hero";
+import { BackgroundCircles, BottomLine, Gradient } from "./design/Hero";
 import { heroIcons } from "../constants";
 import { ScrollParallax } from "react-just-parallax";
 import Generating from "./Generating";
@@ -10,8 +10,7 @@ import Notification from "./Notification";
 import CompanyLogos from "./CompanyLogos";
 
 const Hero = () => {
-
-  const parallaxRef=useRef(null);
+  const parallaxRef = useRef(null);
 
   return (
     <Section
@@ -63,28 +62,25 @@ const Hero = () => {
 
                 {/* this is the  floating box above the robot image */}
 
-
                 <ScrollParallax isAbsolutelyPositioned>
                   <ul className="hidden absolute -left-[5.5rem] bottom-[7.5rem] px-1 py-1 bg-n-9/40 backdrop-blur border border-n-1/10 rounded-2xl xl:flex">
-                  {heroIcons.map((icon,index)=>(
-                    <li className="p-5" key={index}>
-                      <img src={icon} width={24} height={25} alt={icon} />
-                    </li>
-                  ))}
-
+                    {heroIcons.map((icon, index) => (
+                      <li className="p-5" key={index}>
+                        <img src={icon} width={24} height={25} alt={icon} />
+                      </li>
+                    ))}
                   </ul>
                 </ScrollParallax>
 
-                 <ScrollParallax isAbsolutelyPositioned>
+                <ScrollParallax isAbsolutelyPositioned>
                   <Notification
-                  className="hidden absolute -right-[5.5rem] bottom-[11rem] w-[18rem] xl:flex"
-                  title="Code Generation"
-                   />
-                 </ScrollParallax>
-
+                    className="hidden absolute -right-[5.5rem] bottom-[11rem] w-[18rem] xl:flex"
+                    title="Code Generation"
+                  />
+                </ScrollParallax>
               </div>
             </div>
-            <Gradient/>
+            <Gradient />
           </div>
           <div className="absolute -top-[54%] left-1/2 w-[234%] -translate-x-1/2 md:-top-[46%] md:w-[138%] lg:-top-[104%]">
             <img
@@ -96,11 +92,11 @@ const Hero = () => {
             />
           </div>
           {/* this is the moving circles animation component */}
-          <BackgroundCircles/>
+          <BackgroundCircles />
         </div>
-        <CompanyLogos  className="hidden relative z-10 mt-20 lg:block"/>
+        <CompanyLogos className="hidden relative z-10 mt-20 lg:block" />
       </div>
-      <BottomLine/>
+      <BottomLine />
     </Section>
   );
 };

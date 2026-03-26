@@ -1,11 +1,11 @@
 // here we write the code for benifits section of our website
 
-import Section from "./section";
+import Section from "./Section";
 import Heading from "./Heading";
 import { benefits } from "../constants";
 import Arrow from "../assets/svg/Arrow";
 import { GradientLight } from "./design/Benefits";
-import ClipPath from "../assets/svg/ClipPath"
+import ClipPath from "../assets/svg/ClipPath";
 
 const Benifits = () => {
   return (
@@ -49,18 +49,17 @@ const Benifits = () => {
               >
                 <div className="absolute inset-0 opacity-0 transition-opacity hover:opacity-10">
                   {item.imageUrl && (
-                    <img 
-                    src={item.imageUrl}
-                    width={380}
-                    height={362}
-                    alt={item.title}
-                    className="w-full h-full object-cover"
+                    <img
+                      src={item.imageUrl}
+                      width={380}
+                      height={362}
+                      alt={item.title}
+                      className="w-full h-full object-cover"
                     />
-
                   )}
                 </div>
               </div>
-              <ClipPath/>
+              <ClipPath />
             </div>
           ))}
         </div>
